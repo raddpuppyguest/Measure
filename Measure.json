@@ -1,0 +1,10 @@
+{
+  "Name": "Measure",
+  "Author": "You",
+  "Punchline": "Measure ground distance between two clicked points, in yalms.",
+  "Description": "Press a configurable hotkey, then click two points in the world. Measure raycasts each click into world space, computes the horizontal (ground) distance between them in yalms, echoes it to chat, and floats the result over the first click point for a few seconds.",
+  "Tags": [
+    "utility",
+    "tools"
+  ]
+}
